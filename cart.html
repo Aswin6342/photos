@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fragranza</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />\
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif
+    }
+
+    body {
+      background: #fff;
+      color: #222
+    }
+
+    /* Navbar */
+    .navbar {
+      width: 100%;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 60px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .1)
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #003344
+    }
+
+    .menu {
+      display: flex;
+      gap: 30px
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: #444;
+      font-size: 15px;
+      transition: .3s
+    }
+
+    .menu a.active {
+      font-weight: bold;
+      color: #003344
+    }
+
+    .menu a:hover {
+      color: #003344
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: #f9f9f9;
+      border-radius: 25px;
+      padding: 6px 15px;
+      border: 1px solid #ddd
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      background: transparent;
+      padding: 5px;
+      font-size: 14px
+    }
+
+    .icons {
+      display: flex;
+      gap: 15px
+    }
+
+    .icons i {
+      font-size: 18px;
+      color: #000;
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 10px;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: .3s
+    }
+
+    .icons i:hover {
+      background: #003344;
+      color: #fff
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      font-size: 14px;
+      color: #555;
+      margin: 25px 0 20px 300px
+    }
+
+    /* Product area */
+    .product-container {
+      display: flex;
+      gap: 150px;
+      margin-left: 300px;
+      margin-bottom: 50px
+    }
+
+    /* LEFT: images + buttons */
+    .product-images {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      align-items: flex-start
+    }
+
+    .media-row {
+      display: flex;
+      gap: 20px;
+      align-items: center
+    }
+
+    .product-thumbnails {
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .product-thumbnails img {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: .3s
+    }
+
+    .product-thumbnails img:hover {
+      border: 2px solid #003344
+    }
+
+    .main-image-wrap {
+      position: relative
+    }
+
+    .main-image {
+      max-width: 320px;
+      height: auto;
+      display: block
+    }
+
+    /* Like & Share on image */
+    .image-actions {
+      position: absolute;
+      top: 10px;
+      right: -58px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+    }
+
+    .image-actions .action {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid #ddd;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+      transition: .2s
+    }
+
+    .image-actions .action:hover {
+      background: #003344;
+      color: #fff
+    }
+
+    /* Buttons under images */
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 420px
+    }
+
+    /* matches screenshot width */
+    .buttons button {
+      padding: 14px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      border: none;
+      font-weight: bold
+    }
+
+    .buy-now {
+      background: #003344;
+      color: #fff
+    }
+
+    .add-cart {
+      border: 1px solid #003344;
+      background: #fff;
+      color: #003344
+    }
+
+    /* RIGHT: details */
+    .product-details {
+      max-width: 600px
+    }
+
+    .product-details h2 {
+      font-size: 22px;
+      margin-bottom: 5px
+    }
+
+    .brand {
+      color: #555;
+      margin-bottom: 10px
+    }
+
+    .rating {
+      color: green;
+      font-size: 14px;
+      margin-bottom: 10px
+    }
+
+    .stock {
+      color: red;
+      margin-bottom: 15px;
+      font-size: 14px
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 15px
+    }
+
+    .price del {
+      color: #888;
+      margin-left: 8px;
+      font-size: 16px
+    }
+
+    .price span {
+      color: green;
+      font-size: 16px;
+      margin-left: 10px
+    }
+
+    .quantity {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 20px 0
+    }
+
+    .quantity-box {
+      display: flex;
+      align-items: center;
+      border: 1.5px solid #003344;
+      border-radius: 6px;
+      overflow: hidden
+    }
+
+    .quantity-box button {
+      background: none;
+      border: none;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 8px 15px;
+      cursor: pointer;
+      color: #003344
+    }
+
+    .quantity-box span {
+      padding: 8px 20px;
+      font-weight: bold;
+      font-size: 16px
+    }
+
+    .delivery {
+      margin: 20px 0;
+      font-size: 14px
+    }
+
+    .description {
+      margin-top: 20px;
+      font-size: 14px;
+      line-height: 1.6
+    }
+
+    .description h3 {
+      margin-bottom: 10px
+    }
+
+    .offers {
+      margin-top: 20px
+    }
+
+    .offers h3 {
+      margin-bottom: 10px
+    }
+
+    .offers ul {
+      list-style: none;
+      padding: 0
+    }
+
+    .offers li {
+      margin-bottom: 10px;
+      font-size: 14px
+    }
+
+    .offers li i {
+      color: green;
+      margin-right: 8px
+    }
+
+    .offerzone {
+      margin-top: 50px;
+    }
+
+    .offer {
+      width: 100%;
+      height: 700px;
+      /* aspect-ratio: 2/1; */
+      /* padding: 20px 50px; */
+      margin: auto;
+      border: solid black 2px;
+      overflow-x: scroll;
+      /* overflow-x:hidden; */
+
+      overflow-y: hidden;
+      /* white-space: nowrap; */
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      border: none;
+
+    }
+
+    .featuredbtn {
+      margin-left: 88%;
+      margin-top: -50px;
+    }
+
+    .featuredbtn a {
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+      border-style: solid;
+      border-width: 2px;
+      border-color: rgb(208, 200, 200);
+      background-color: white;
+      display: inline-block;
+      padding: 8px;
+
+    }
+
+    .fearured {
+      width: 94%;
+      height: 550px;
+      aspect-ratio: 2/1;
+      padding: 20px 50px;
+      margin: auto;
+      border: solid black 2px;
+      overflow-x: scroll;
+
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      border: none;
+      margin-top: 30px;
+      scrollbar-width: none;
+      margin-left: 20px;
+
+
+    }
+
+    .pics {
+      display: flex;
+      gap: 70px;
+
+    }
+
+    .bgwhite {
+      border-bottom-right-radius: 100px;
+      border-top-left-radius: 100px;
+      box-shadow: 5px 5px 5px 5px rgba(42, 41, 41, 0.1);
+
+      height: 350px;
+      width: 320px;
+      border-style: solid;
+      border-width: 1px;
+      border-color: antiquewhite;
+      background-color: white;
+      /* transform: 0.5s; */
+
+      transition: 0.5s;
+
+    }
+
+    .bgwhite:hover {
+      border-bottom-left-radius: 100px;
+      border-top-right-radius: 100px;
+      border-bottom-right-radius: 0px;
+      border-top-left-radius: 0px;
+
+    }
+
+    .collection {
+      margin-top: 30px;
+      margin-left: 25px;
+      border-radius: 30px;
+      height: 260px;
+      width: 260px;
+      transition: width 2s, height 2s, transform 1s;
+    }
+
+    .collection:hover {
+      height: 280px;
+      width: 280px;
+    }
+
+    .btnAddToCart {
+      display: inline-block;
+      padding: 10px;
+      text-align: center;
+      height: 45px;
+      width: 300px;
+      background-color: #0d2a46;
+      border-radius: 5px;
+      border: none;
+      color: white;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<,footer>>>>>>>>>>>>> */
+
+    .footer {
+      margin-top: 70PX;
+      background-color: rgba(123, 177, 184, 0.762);
+      height: 300px;
+      max-width: 100%;
+      display: flex;
+      gap: 150px;
+      padding: 30px;
+      border-bottom: 2px solid rgb(5, 5, 5);
+    }
+
+    .page {
+      display: flex;
+      gap: 150px;
+      margin-left: 350px;
+
+
+    }
+
+
+
+    .underfooter {
+      display: flex;
+      justify-content: space-between;
+      background-color: rgba(123, 177, 184, 0.762);
+      height: 60px;
+      max-width: 100%;
+      padding-top: 10px;
+    }
+
+    /* .under{
+    display: flex;
+    justify-content: space-between;
+} */
+    .web {
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Fragranza</div>
+    <div class="menu">
+      <a href="home.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="#">Gifting</a>
+      <a href="#">About</a>
+    </div>
+    <div class="search-box">
+      <i class="fa fa-search"></i>
+      <input type="text" placeholder="Search Here">
+    </div>
+    <div class="icons">
+      <i class="fa fa-shopping-cart"></i>
+      <i class="fa fa-bell"></i>
+      <i class="fa fa-user"></i>
+    </div>
+  </nav>
+
+  <div class="breadcrumb">Home > Products > Kyros Eau De Parfum 100ml for Men</div>
+
+  <div class="product-container">
+    <!-- LEFT: images + buttons -->
+    <div class="product-images">
+      <div class="media-row">
+        <div class="product-thumbnails">
+          <img src="autograph.png" alt="Thumb1">
+          <img src="signature.png" alt="Thumb2">
+          <img src="notes.png" alt="Thumb3">
+        </div>
+
+        <div class="main-image-wrap">
+          <img src="autograph.png" class="main-image" alt="Product">
+          <div class="image-actions">
+            <button class="action" aria-label="Like"><i class="fa-regular fa-heart"></i></button>
+            <button class="action" aria-label="Share"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Buttons under the images -->
+      <div class="buttons">
+        <button class="buy-now"><a href="payment.html">Purchase Now</a></button>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- RIGHT: details -->
+    <div class="product-details">
+      <h2>Autograph eau de parfum 100ml for men</h2>
+      <div class="brand">Autograph</div>
+      <div class="rating"><b>4.5 ★</b> | 1,000 Ratings</div>
+      <div class="stock">Hurry only few stocks left!</div>
+
+      <div class="price">Rs 899 <del>Rs 2000</del> <span>61% off</span></div>
+
+      <div class="quantity">
+        <div class="quantity-box">
+          <button>-</button><span>1</span><button>+</button>
+        </div>
+      </div>
+
+      <div class="delivery">
+        <b>Delivery</b><br>
+        Delivery by 28 Aug, Wednesday | Free if ordered before 9:24 PM
+      </div>
+
+      <div class="description">
+        <h3>Description</h3>
+        <p>
+          This fragrance exudes a confident and enigmatic personality. Its composition features
+          a top note of lemon and mandarin with a twist of apple that enhances the freshness.
+          The heart reveals a warm blend of high-grade lavender and a hint of cinnamon, beautifully
+          wrapped in patchouli, musk, and vanilla to ensure a powerful and flowing scent.
+        </p>
+      </div>
+
+      <div class="offers">
+        <h3>Available Offers</h3>
+        <ul>
+          <li><i class="fa fa-tag"></i> Buy two of the same product and get a third one free.</li>
+          <li><i class="fa fa-tag"></i> Enjoy free standard shipping on orders exceeding ₹1,399.</li>
+          <li><i class="fa fa-tag"></i> Get 15% off your first order.</li>
+          <li><i class="fa fa-tag"></i> Receive a free tool case with the purchase of any perfume over ₹2,000.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section class="offerzone">
+    <div class="offer">
+      <div>
+        <h1 style="font-size: 30px; margin-left: 70px; margin-top: 50px;">
+          <span>Suggested For you</span>
+        </h1>
+        <div class="featuredbtn">
+          <a class="skipbtns" href=""><img src="skip2.png" alt="" height="25px" width="25px"></a>
+          <a class="skipbtns" href=""><img src="skip1.png" alt="" height="25px" width="25px"></a>
+        </div>
+      </div>
+
+      <div class="fearured">
+
+        <div class="pics">
+          <div class="pic1">
+            <div class="bgwhite">
+
+              <img class="collection" src="nereus.png" alt="" height="250px" width="270px"><br>
+            </div>
+            <p style="margin-top: 15px;">Autograph Eau De Parfum 100ml <br>For Man</p>
+            <h2> <span>Rs 650</span><span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;">
+                Rs 1400</span></h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+          <div class="pic2">
+            <div class="bgwhite">
+
+              <img class="collection" src="kyros.png" alt="">
+            </div>
+            <p style="margin-top: 15px;">Kyros Eau De Perfum 100ml <br>For Man</p>
+            <h2>Rs 899<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 2000</span>
+            </h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+          <div class="pic3">
+            <div class="bgwhite">
+
+              <img class="collection" src="oud.png" alt="">
+            </div>
+            <p style="margin-top: 15px;">Autograph Eau De Parfum 100ml <br>For Man</p>
+            <h2>Rs 999<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 2241</span>
+            </h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+          <div class="pic4">
+            <div class="bgwhite">
+              <img class="collection" src="royal.png" alt="">
+            </div>
+            <p style="margin-top: 15px;">Royal Eau De Parfum 100ml <br>For Man</p>
+            <h2>Rs 650<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 1400</span>
+            </h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+          <div class="pic5">
+            <div class="bgwhite">
+
+              <img class="collection" src="autograph - Copy.png" alt="">
+            </div>
+            <p style="margin-top: 15px;">Royal Eau De Parfum 100ml <br>For Man</p>
+            <h2><span> Rs 650<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs
+                  1400</span></span></h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- <footer></footer> -->
+  <section class="footer">
+    <div class="frag">
+      <H2 style="margin-top: 90px; font-weight: bolder;color:  #0d2a46;">Fragranzia</H2>
+    </div>
+    <div class="page">
+      <div class="all">
+        <p style="font-weight: bold;">Page</p>
+        <p>Home</p>
+        <p>Products</p>
+        <p>Gifting</p>
+        <p>About</p>
+        <p>profile</p>
+      </div>
+      <div class="QuickLinks">
+        <p style="font-weight: bold;">Quick Links</p>
+        <p>Privacy policy</p>
+        <p>Terms and conditions</p>
+        <p>FAQs</p>
+        <p>Customer Service</p>
+
+      </div>
+      <div class="info">
+        <p>qwertyu@gmail.com</p>
+        <p>+9400653289</p>
+        <p style="font-weight: bold;">Social Media</p>
+        <div class="sevenicons">
+          <i class="fa-brands fa-instagram fa-2xl"></i>
+          <i class="fa-brands fa-facebook fa-2xl"></i>
+          <i class="fa-brands fa-twitter fa-2xl"></i>
+          <i class="fa-brands fa-youtube fa-2xl"></i>
+          <i class="fa-brands fa-linkedin fa-2xl"></i>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="underfooter">
+    <div class="web">
+      <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Web Accessibility </p>
+      <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Terms Of Use </p>
+      <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Privacy Statement</p>
+      <p style="border-right: 2px solid black; width: 140px; margin-left: 30px;">Contact Us</p>
+    </div>
+
+    <div class="company">
+      <p style="margin-right: 20px;">@2024 fragranzia Company.All reserved.</p>
+    </div>
+  </div>
+</body>
+
+</html>

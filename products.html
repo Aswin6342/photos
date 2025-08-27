@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Perfume Store</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .top-banner {
+            background-color: #1e5a6b;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .breadcrumb {
+            background: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        .breadcrumb-item+.breadcrumb-item::before {
+            content: ">";
+            color: #6c757d;
+        }
+
+        .product-card {
+            /* border: 2px solid #e9ecef; */
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            background: white;
+
+
+            /* border-bottom-right-radius: 100px;
+            border-top-left-radius: 100px;
+            box-shadow: 5px 5px 5px 5px rgba(42, 41, 41, 0.1);
+
+
+            border-style: solid;
+            border-width: 1px;
+            border-color: antiquewhite;
+            background-color: white;
+            /* transform: 0.5s; */
+
+            /* transition: 0.5s;  */
+        }
+
+        /* .product-card:hover {
+            border-bottom-left-radius: 100px;
+            border-top-right-radius: 100px;
+            border-bottom-right-radius: 0px;
+            border-top-left-radius: 0px;
+        } */
+
+        .product-image {
+            width: 120px;
+            height: 160px;
+            object-fit: contain;
+            margin: 20px auto;
+        }
+
+        .product-title {
+            font-size: 16px;
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .price-section {
+            margin-bottom: 20px;
+        }
+
+        .current-price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-right: 10px;
+        }
+
+        .original-price {
+            font-size: 14px;
+            color: #6c757d;
+            text-decoration: line-through;
+        }
+
+        .add-to-cart {
+            background-color: #1e5a6b;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: 500;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+
+        .add-to-cart:hover {
+            background-color: #164550;
+            color: white;
+        }
+
+        .sort-filter-section {
+            margin-bottom: 30px;
+            align-items: center;
+        }
+
+        .filter-btn {
+            border: 2px solid #dee2e6;
+            background: white;
+            padding: 8px 40px;
+            border-radius: 50px;
+            color: #333;
+            font-weight: 500;
+            display: flex;
+            text-align: center;
+        }
+
+
+        .filter-btn:hover {
+            background-color: #f8f9fa;
+            border-color: #1e5a6b;
+            color: #1e5a6b;
+        }
+
+        .sort-options {
+            /* display: flex; */
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+           
+        }
+
+        .sort-option {
+            color: #6c757d;
+            text-decoration: none;
+            padding: 5px 0;
+            font-size: 12px;
+        }
+
+        .sort-option:hover,
+        .sort-option.active {
+            color: #1e5a6b;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .sort-filter-section {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+
+            .sort-options {
+                justify-content: flex-start;
+                width: 100%;
+            }
+        }
+
+        .bgwhite {
+            border-bottom-right-radius: 100px;
+            border-top-left-radius: 100px;
+            box-shadow: 5px 5px 5px 5px rgba(42, 41, 41, 0.1);
+
+            height: 350px;
+            width: 100%;
+            border-style: solid;
+            border-width: 1px;
+            border-color: antiquewhite;
+            background-color: white;
+            /* transform: 0.5s; */
+
+            transition: 0.5s;
+
+        }
+
+        .bgwhite:hover {
+            border-bottom-left-radius: 100px;
+            border-top-right-radius: 100px;
+            border-bottom-right-radius: 0px;
+            border-top-left-radius: 0px;
+
+        }
+
+        .niku button {
+            background-color: white;
+            color: black;
+            border: 2px solid #062646;
+            padding: 15px 35px;
+            /* border-radius: 5px; */
+            font-weight: 500;
+            width: 200px;
+            transition: background-color 0.3s ease;
+        }
+
+        .footer {
+            margin-top: 70PX;
+            background-color: rgba(123, 177, 184, 0.762);
+            height: 300px;
+            max-width: 100%;
+            display: flex;
+            gap: 150px;
+            padding: 30px;
+            border-bottom: 2px solid rgb(5, 5, 5);
+        }
+
+        .page {
+            display: flex;
+            gap: 150px;
+            margin-left: 350px;
+
+
+        }
+
+
+
+        .underfooter {
+            display: flex;
+            justify-content: space-between;
+            background-color: rgba(123, 177, 184, 0.762);
+            height: 60px;
+            max-width: 100%;
+            padding-top: 10px;
+        }
+
+        /* .under{
+    display: flex;
+    justify-content: space-between;
+} */
+        .web {
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        ENJOY FESTIVE DISCOUNTS! FREE SHIPPING ABOVE 999 !
+    </div>
+
+    <div class="container mt-4">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="home.html" class="text-muted">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Products</li>
+            </ol>
+        </nav>
+
+        <!-- Page Title and Sorting -->
+        <div class="row sort-filter-section">
+            <div class="col-md-6">
+                <h2 class="mb-0">All Products</h2>
+            </div>
+            <div class="col-md-6">
+                <div class="d-flex justify-content-md-end justify-content-start align-items-center">
+                    <span class="me-3 text-muted">Sort By:</span>
+                    <div class="sort-options me-4">
+                        <a href="#" class="sort-option active">Relevance</a>
+                        <a href="#" class="sort-option">Newest First</a>
+                        <a href="#" class="sort-option">Popularity</a>
+                        <a href="#" class="sort-option">Price--Low to High</a>
+                        <a href="#" class="sort-option">Price--High to Low</a>
+                    </div>
+                    <button class="btn filter-btn">
+                        Filter <i class="fas fa-sliders-h ms-2 mt-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="row">
+            <!-- Product 1 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="product-card h-100">
+                    <img src="autograph.png" alt="Kyros Eau De Parfum" class="product-image bgwhite">
+                    <h5 class="product-title">Kyros Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 899</span>
+                        <span class="original-price">₹ 2000</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="product-card h-100">
+                    <img src="kyros.png" alt="Kyros Eau De Parfum" class="product-image bgwhite">
+                    <h5 class="product-title">Kyros Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 899</span>
+                        <span class="original-price">₹ 2000</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="product-card h-100">
+                    <img src="oud.png" alt="Kyros Eau De Parfum" class="product-image bgwhite">
+                    <h5 class="product-title">Kyros Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 899</span>
+                        <span class="original-price">₹ 2000</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Products Row -->
+        <div class="row">
+            <!-- Product 4 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="product-card h-100">
+                    <img src="nereus.png" alt="Perfume Bottle" class="product-image bgwhite">
+                    <h5 class="product-title">Premium Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 1299</span>
+                        <span class="original-price">₹ 2500</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="product-card h-100">
+                    <img src="royal.png" alt="Blue Perfume" class="product-image bgwhite">
+                    <h5 class="product-title">Ocean Blue Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 999</span>
+                        <span class="original-price">₹ 1999</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="product-card h-100">
+                    <img src="ajmal.png" alt="Royal Perfume" class="product-image bgwhite">
+                    <h5 class="product-title">Royal Collection Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 1199</span>
+                        <span class="original-price">₹ 2200</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <!-- Additional Products Row -->
+        <div class="row">
+            <!-- Product 4 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="product-card h-100">
+                    <img src="nereus.png" alt="Perfume Bottle" class="product-image bgwhite">
+                    <h5 class="product-title">Premium Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 1299</span>
+                        <span class="original-price">₹ 2500</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="product-card h-100">
+                    <img src="royal.png" alt="Blue Perfume" class="product-image bgwhite">
+                    <h5 class="product-title">Ocean Blue Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 999</span>
+                        <span class="original-price">₹ 1999</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-lg-4 col-md-6 mb-4 ">
+                <div class="product-card h-100">
+                    <img src="ajmal.png" alt="Royal Perfume" class="product-image bgwhite">
+                    <h5 class="product-title">Royal Collection Eau De Parfum 100ml For Men</h5>
+                    <div class="price-section">
+                        <span class="current-price">₹ 1199</span>
+                        <span class="original-price">₹ 2200</span>
+                    </div>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <div class="d-flex justify-content-center mb-5 niku">
+        <button>Load more</button>
+    </div>
+
+    <section class="footer">
+        <div class="frag">
+            <H2 style="margin-top: 90px; font-weight: bolder;color:  #0d2a46;">Fragranzia</H2>
+        </div>
+        <div class="page">
+            <div class="all">
+                <p style="font-weight: bold;">Page</p>
+                <p>Home</p>
+                <p>Products</p>
+                <p>Gifting</p>
+                <p>About</p>
+                <p>profile</p>
+            </div>
+            <div class="QuickLinks">
+                <p style="font-weight: bold;">Quick Links</p>
+                <p>Privacy policy</p>
+                <p>Terms and conditions</p>
+                <p>FAQs</p>
+                <p>Customer Service</p>
+
+            </div>
+            <div class="info">
+                <p>qwertyu@gmail.com</p>
+                <p>+9400653289</p>
+                <p style="font-weight: bold;">Social Media</p>
+                <div class="sevenicons">
+                    <i class="fa-brands fa-instagram fa-2xl"></i>
+                    <i class="fa-brands fa-facebook fa-2xl"></i>
+                    <i class="fa-brands fa-twitter fa-2xl"></i>
+                    <i class="fa-brands fa-youtube fa-2xl"></i>
+                    <i class="fa-brands fa-linkedin fa-2xl"></i>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="underfooter">
+        <div class="web">
+            <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Web Accessibility </p>
+            <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Terms Of Use </p>
+            <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Privacy Statement</p>
+            <p style="border-right: 2px solid black; width: 140px; margin-left: 30px;">Contact Us</p>
+        </div>
+
+        <div class="company">
+            <p style="margin-right: 20px;">@2024 fragranzia Company.All reserved.</p>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

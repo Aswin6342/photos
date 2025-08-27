@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />\
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+  <style>
+    .navbar {
+      margin-left: 30px;
+      margin-right: 30px;
+      justify-content: space-evenly;
+
+
+    }
+
+    .navbar-brand {
+      font-weight: bolder;
+      font-size: 20px;
+    }
+
+    .btn123 a {
+      border: solid;
+      border-color: rgb(248, 232, 232);
+      border-width: 2px;
+      background-color: white;
+      height: 45px;
+      width: 45px;
+      margin-left: 10px;
+      /* box-shadow: 2px 5px 6px rgba(0,0,0,0.1); */
+      box-shadow: 2px 2px 2px rgba(55, 54, 54, 0.1);
+      border-style: solid;
+
+    }
+
+    .btn123 .c {
+      margin-left: 13px;
+      margin-top: 13px;
+      color: black;
+    }
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<<navbar>>>>>>>>>>>>>>>>>>>>>>>> */
+
+    .blueline {
+      background-color: #0d2a46;
+      height: 50px;
+      max-width: 100%;
+      color: white;
+      font-weight: bolder;
+      text-align: center;
+      padding: 10PX;
+    }
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<<blue>>>>>>>>>>>>>>>>>>>>>>>>>>> */
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<carosal>>>>>>>>>>>>>>>>>>>>> */
+
+    .carousel-inner {
+      padding: 50px;
+      /* margin-left: 1000px; */
+
+
+    }
+
+    .masjid {
+      margin-left: 10px;
+      height: 384px;
+      width: 1390px;
+      position: relative;
+
+    }
+
+    .bottles {
+      position: absolute;
+      z-index: 4;
+      top: 60px;
+      left: 830px;
+
+    }
+
+    .contents {
+      position: absolute;
+      z-index: 3;
+      top: 60px;
+      left: 100px;
+      color: white;
+    }
+
+    .sh {
+      display: inline-block;
+      background-color: white;
+      color: black;
+      height: 40px;
+      width: 130px;
+      border-radius: 5px;
+      border: none;
+      margin-top: 10px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<carosal/>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
+
+
+
+    .partthree {
+      display: flex;
+      justify-content: center;
+      gap: 35px;
+      margin-left: -10px;
+
+
+    }
+
+    .three1 {
+      height: 250px;
+      width: 435px;
+      background-color: rgba(234, 229, 232, 1);
+      border-radius: 20px;
+      padding: 20px;
+      position: relative;
+      display: flex;
+      gap: 45px;
+    }
+
+    .three2 {
+      height: 250px;
+      width: 435px;
+
+      background-color: rgba(234, 229, 232, 1);
+      border-radius: 20px;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    .Gift {
+      margin-top: -23px;
+
+    }
+
+    .three3 {
+      height: 250px;
+      width: 435px;
+      background-color: rgba(234, 229, 232, 1);
+      border-radius: 20px;
+      padding: 20px;
+      position: relative;
+      display: flex;
+    }
+
+    .grp {
+      margin-top: -40px;
+    }
+
+    .btle3 {
+      position: absolute;
+      left: 190px;
+      top: 50px;
+
+    }
+
+
+
+    .three1 h1 {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .three2 h1 {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .three3 h1 {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<part3>>>>>>>>>>>>>>>>>>>>>>>>>> */
+
+
+
+
+    .fast {
+      /* display: flex;
+    justify-content: center;
+    gap: 30px;
+    border-color: black;
+    /* margin-left: 150px; */
+      /* margin-top: 20px;
+    gap: 50px;
+  border-style: solid;
+  border-width:1px;
+    border-radius: 5px; */
+
+      display: flex;
+      justify-content: space-between;
+      /* text-align: center; */
+      align-items: center;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 2px 5px 6px rgba(0, 0, 0, 0.1);
+      max-width: 1380px;
+      margin-left: 70px;
+      margin-top: 30px;
+      gap: 10px;
+      font-family: Arial, Helvetica, sans-serif;
+      border-style: solid;
+      border-width: 1px;
+      border-color: antiquewhite;
+    }
+
+
+    .one {
+      display: flex;
+    }
+
+    .i {
+      margin-top: 30px;
+      color: #0d2a46;
+
+    }
+
+    .p {
+      margin-left: 30px;
+    }
+
+
+    .pics {
+      gap: 70px;
+    }
+
+
+
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<featured>>>>>>>>>>>>>>>>> */
+
+
+
+    .fearured {
+      width: 94%;
+      height: 550px;
+      aspect-ratio: 2/1;
+      padding: 20px 50px;
+      margin: auto;
+      border: solid black 2px;
+      overflow-x: scroll;
+
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      border: none;
+      margin-top: 30px;
+      scrollbar-width: none;
+      margin-left: 20px;
+
+
+    }
+
+    .featuredbtn {
+      margin-left: 88%;
+      margin-top: -50px;
+    }
+
+    .featuredbtn a {
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+      border-style: solid;
+      border-width: 2px;
+      border-color: rgb(208, 200, 200);
+      background-color: white;
+      display: inline-block;
+      padding: 8px;
+
+    }
+
+    .pics {
+      display: flex;
+    }
+
+
+
+    .bgwhite {
+      border-bottom-right-radius: 100px;
+      border-top-left-radius: 100px;
+      box-shadow: 5px 5px 5px 5px rgba(42, 41, 41, 0.1);
+
+      height: 350px;
+      width: 320px;
+      border-style: solid;
+      border-width: 1px;
+      border-color: antiquewhite;
+      background-color: white;
+      /* transform: 0.5s; */
+
+      transition: 0.5s;
+
+    }
+
+    .bgwhite:hover {
+      border-bottom-left-radius: 100px;
+      border-top-right-radius: 100px;
+      border-bottom-right-radius: 0px;
+      border-top-left-radius: 0px;
+
+    }
+
+    .collection {
+      margin-top: 30px;
+      margin-left: 25px;
+      border-radius: 30px;
+      height: 260px;
+      width: 260px;
+      transition: width 2s, height 2s, transform 1s;
+    }
+
+    .collection:hover {
+      height: 280px;
+      width: 280px;
+    }
+
+    .btnAddToCart {
+      display: inline-block;
+      padding: 10px;
+      text-align: center;
+      height: 45px;
+      width: 300px;
+      background-color: #0d2a46;
+      border-radius: 5px;
+      border: none;
+      color: white;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<text>>>>>>>>>>>>>>> */
+
+
+    .text {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 35px;
+    }
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<<<newarrivals>>>>>>>>>>>>>>>>>>> */
+
+
+    .newarrivals {
+      margin-top: 50px;
+      /* display: flex;
+    justify-content: space-between; */
+      /* gap: 50px; */
+      margin-left: 60px;
+      height: 700px;
+      border-radius: 20px;
+
+
+    }
+
+    .imgesgroup {
+      display: flex;
+      justify-self: center;
+      gap: 20px;
+      position: relative;
+
+
+      /* margin-left: 30px; */
+    }
+
+    .newimges1 {
+      height: 550px;
+      width: 390px;
+      border-radius: 10px;
+      transition: 1s;
+      margin-top: 20px;
+
+    }
+
+    .newimges1:hover {
+      width: 450px;
+      border-radius: 0px;
+
+
+    }
+
+    .newimges2 {
+      height: 550px;
+      width: 390px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    .newimges2:hover {
+      width: 450px;
+      transition: width 1s, height 1s, transform 1s;
+      border-radius: 0px;
+
+    }
+
+    .newimges3 {
+      height: 550px;
+      width: 390px;
+      border-radius: 10px;
+      margin-top: 20px;
+
+    }
+
+    .newimges3:hover {
+      width: 450px;
+      transition: width 1s, height 1s, transform 1s;
+      border-radius: 0px;
+
+    }
+
+    .rotatetext1 {
+      position: absolute;
+      top: 385px;
+      margin-left: -70px;
+      font-size: 40px;
+      color: white;
+      font-weight: bolder;
+    }
+
+    .rotatetext2 {
+      position: absolute;
+      top: 360px;
+      font-size: 40px;
+      margin-left: -90px;
+      color: white;
+      font-weight: bolder;
+
+
+    }
+
+    .rotatetext3 {
+      position: absolute;
+      top: 395px;
+      font-size: 40px;
+      margin-left: -60px;
+      color: white;
+      font-weight: bolder;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<.Categories>>>>>>>>>>>>> */
+
+
+
+
+    .Categories {
+      display: flex;
+      gap: 55px;
+      margin-top: 40px;
+      /* margin-left: 100px; */
+
+    }
+
+    .Cate {
+      margin-left: 70px;
+    }
+
+
+    .categoriesimgs {
+      margin-left: 20px;
+      margin-top: 20px;
+      height: 180px;
+      width: 180px;
+      border-radius: 50%;
+    }
+
+    .blue {
+      color: #083a43;
+    }
+
+
+    .explorebg {
+      background-color: white;
+      height: 230px;
+      width: 230px;
+      border: rgb(240, 235, 235);
+      box-shadow: 2px 2px 2px rgba(42, 41, 41, 0.1);
+      border-style: solid;
+      border-width: medium;
+      border-radius: 50%;
+
+    }
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<<<,offerzone>>>>>>>>>>>>>>>> */
+    .offerzone {
+      margin-top: 50px;
+    }
+
+    .offer {
+      width: 100%;
+      height: 700px;
+      /* aspect-ratio: 2/1; */
+      /* padding: 20px 50px; */
+      margin: auto;
+      border: solid black 2px;
+      overflow-x: scroll;
+      /* overflow-x:hidden; */
+
+      overflow-y: hidden;
+      /* white-space: nowrap; */
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      border: none;
+
+    }
+
+    /* .offerzone{
+ width: 90%;
+  height: 550px;} */
+
+
+    /* <<<<<<<<<<<<<<<<<<lastpart>>>>>>>>>>>>>>>>. */
+
+    .lastpart {
+      height: 350px;
+      max-width: 100%;
+      background-image: url(white.png);
+      background-repeat: no-repeat;
+      background-size: cover;
+      margin-left: 70px;
+      margin-top: 50px;
+      margin-right: 70px;
+      border-radius: 20px;
+      padding: 70px;
+
+    }
+
+    .last {
+      position: relative;
+    }
+
+    .lastimg {
+      position: absolute;
+      top: 1px;
+      left: 845px;
+
+    }
+
+    .lstbtn {
+      padding: 10px;
+      color: white;
+      background-color: #0d2a46;
+      height: 50px;
+      width: 150px;
+      border-radius: 10px;
+      border: none;
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+
+    /* <<<<<<<<<<<<<<<<<<<<<<<<,footer>>>>>>>>>>>>> */
+
+    .footer {
+      margin-top: 70PX;
+      background-color: rgba(123, 177, 184, 0.762);
+      height: 300px;
+      max-width: 100%;
+      display: flex;
+      gap: 150px;
+      padding: 30px;
+      border-bottom: 2px solid rgb(5, 5, 5);
+    }
+
+    .page {
+      display: flex;
+      gap: 150px;
+      margin-left: 350px;
+
+
+    }
+
+
+
+    .underfooter {
+      display: flex;
+      justify-content: space-between;
+      background-color: rgba(123, 177, 184, 0.762);
+      height: 60px;
+      max-width: 100%;
+      padding-top: 10px;
+    }
+
+    /* .under{
+    display: flex;
+    justify-content: space-between;
+} */
+    .web {
+      display: flex;
+      justify-content: space-between;
+    }
+
+
+
+    /* 
+// Source mixin
+@mixin make-container($padding-x: $container-padding-x) {
+  width: 100%;
+  padding-right: $padding-x;
+  padding-left: $padding-x;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* // Usage */
+    /* .custom-container {
+  @include make-container();
+} */
+
+    /* === Base Layout === */
+   
+
+    /* ========== LG ↓ (1200px) ========== */
+    @media (max-width: 1200px) {
+
+      .pics,
+      .imgesgroup {
+        flex: 1 1 48%;
+      }
+
+      .Categories {
+        flex: 1 1 30%;
+      }
+
+      .contents h1 {
+        font-size: 2rem;
+      }
+    }
+
+    /* ========== MD ↓ (992px) ========== */
+    @media (max-width: 992px) {
+
+      .pics,
+      .imgesgroup {
+        flex: 1 1 100%;
+      }
+
+      .Categories {
+        flex: 1 1 45%;
+      }
+
+      .contents h1 {
+        font-size: 1.8rem;
+      }
+
+      .contents p {
+        font-size: 1rem;
+      }
+
+      .navbar-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .footer,
+      .underfooter {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+      }
+    }
+
+    /* ========== SM ↓ (768px) ========== */
+    @media (max-width: 768px) {
+      .masjid {
+        height: 80vh;
+      }
+
+      .contents h1 {
+        font-size: 1.5rem;
+      }
+
+      .contents p {
+        font-size: 0.95rem;
+      }
+
+      .Categories {
+        flex: 1 1 100%;
+      }
+
+      .explorebg {
+        width: 160px;
+        height: 160px;
+      }
+
+      .categoriesimgs {
+        width: 110px;
+        height: 110px;
+      }
+
+      .btnAddToCart {
+        width: 100%;
+      }
+    }
+
+    /* ========== XS ↓ (576px) ========== */
+    @media (max-width: 576px) {
+      .contents h1 {
+        font-size: 1.2rem;
+      }
+
+      .contents p {
+        font-size: 0.85rem;
+      }
+
+      .explorebg {
+        width: 140px;
+        height: 140px;
+      }
+
+      .categoriesimgs {
+        width: 100px;
+        height: 100px;
+      }
+
+      .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+    }
+
+    /* ========== XS ↓ (400px) ========== */
+    @media (max-width: 400px) {
+
+      h1,
+      .text {
+        font-size: 1rem;
+      }
+
+      p {
+        font-size: 0.8rem;
+      }
+
+      .explorebg {
+        width: 120px;
+        height: 120px;
+      }
+
+      .categoriesimgs {
+        width: 90px;
+        height: 90px;
+      }
+    }
+
+    /* ========== XS ↓ (360px) ========== */
+    @media (max-width: 360px) {
+      .contents h1 {
+        font-size: 1rem;
+      }
+
+      .contents p {
+        font-size: 0.75rem;
+      }
+
+      .explorebg {
+        width: 110px;
+        height: 110px;
+      }
+
+      .categoriesimgs {
+        width: 80px;
+        height: 80px;
+      }
+    }
+
+    /* === Touch devices: disable hover effects === */
+    @media (hover: none) {
+
+      .collection:hover,
+      .newimges1:hover,
+      .newimges2:hover,
+      .newimges3:hover {
+        transform: none;
+        border-radius: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<NAV>>>>>>>>>>>>>>>>>>>>>>>> -->
+
+
+
+
+  <nav class="navbar navbar-expand-lg bg-white">
+    <div class="container-fluid ">
+      <a class="navbar-brand fs-2  " href="#">
+        <h1 class="frag" style="color: #0d2a46;font-weight: bold;">Fragranzia</h1>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <form class="d-flex gap-3">
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 flex gap-3">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Gifting</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+
+            <input class="form-control me-2 rounded-pill" type="search" placeholder="Search Here" aria-label="Search" />
+            <div class="btn123 d-flex gap-1 ">
+              <a href="cart.html" class="btn1  rounded-circle" type="submit"><i
+                  class=" c fa-solid fa-cart-shopping"></i></a>
+              <a href="cart.html" class="btn2  rounded-circle" type="submit"><i class=" c fa-solid fa-bell"></i></a>
+              <a href="index.html" class="btn3  rounded-circle" type="submit"><i class=" c fa-solid fa-user"></i></a>
+            </div>
+
+
+          </ul>
+        </div>
+    </div>
+    </form>
+  </nav>
+
+
+
+
+
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<nav>>>>>>>>>>>>>>>>>> -->
+
+
+  <div class="blueline">
+    <p>ENJOY FESTIVE DISCOUNTS!FREE SHIPPING ABOVE 999!</p>
+  </div>
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<carosal>>>>>>>>>>>>>>>>>>>>>>>>>> -->
+
+  <div class="d-flex justify-content-center">
+    <div id="carouselExampleAutoplaying" class="carousel slide " data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <!-- <div class="main1 d-block w-100 rounded-5" alt="..." height="400px" width="500px"></div> -->
+          <div class="masjid ">
+            <img class="masji d-block w-100 rounded-5" src="im2.jpg" alt="" height="400px" max- width="1250px">
+          </div>
+          <div class="contents">
+            <h1>Discover Perfumes that<br>celebrate individuality</h1>
+            <p>Every moment with an unforgettable<br> essence</p>
+            <a class="sh" href="products.html" style="text-decoration: none; color: black;">Shop Now</a>
+          </div>
+
+          <div class="bottles">
+            <img class="botl" src="orangebotle.png" alt="" height="300px">
+          </div>
+          <!-- <img src="perfumes1.jpg" class="d-block w-100 rounded-5" alt="..." height="400px" width="500px"> -->
+          <!-- <img src="bottle2.jpeg" alt=""> -->
+        </div>
+        <div class="carousel-item">
+          <!-- <img src="perfume2.jpg" class="d-block  rounded-5"  alt="..." height="400px" width="100%"> -->
+          <!-- <div class="main2 d-block w-100 rounded-5" alt="..."></div> -->
+          <div class="masjid">
+            <img class="masji  w-100 rounded-5" src="im1.jpg" alt="" height="400px" max- width="1380px">
+          </div>
+          <div class="contents">
+            <h1>Discover Perfumes that<br>celebrate individuality</h1>
+            <p>Every moment with an unforgettable<br> essence</p>
+            <a class="sh" href="products.html" style="text-decoration: none; color: black;">Shop Now</a>
+          </div>
+          <div class="bottles">
+            <img class="bot2" src="dbottle.png" alt="" height="300px">
+          </div>
+
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="prev">
+        <!-- <span class="carousel-control-prev-icon" aria-hidden="true"></span> -->
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="next">
+        <!-- <span class="carousel-control-next-icon" aria-hidden="true"></span> -->
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<carosal/>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> -->
+
+
+  <div class="partthree">
+    <div class="three1 ">
+      <div>
+        <h1>Unlock Exclusive <br> Offers</h1>
+        <p>Discover special deals <br>tailared just for you!</p>
+      </div>
+      <img style="height: 220px;" width="180px" src="orange.png" alt="">
+
+    </div>
+    <div class="three2">
+      <h1>Gift a Scents to you loved one</h1>
+      <p>Make your more beautiful</p>
+      <img class="Gift" tyle="height: 260px;" width="260px; mar" src="pink.png" alt="">
+    </div>
+    <div class="three3 d-flex align-items-center justify-content-between p-4 rounded-4">
+      <!-- Left side: Text + Badge -->
+      <div class="cont text-start">
+        <h1 class="mb-3">Luxury Scents<br>Starting at $4,000</h1>
+        <div class="shop-badge mt-3">
+          <img class="grp" src="shopnow.png" style="height: 120px; width: 200px;" alt="Shop Now">
+        </div>
+      </div>
+
+      <!-- Right side: Bottle -->
+      <div>
+        <img class="btle3" src="three.png" style="height: 200px; width: 230px;" alt="Bottle">
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<fast>>>>>>>>>>>>>>>>>>>>>>> -->
+  <!-- Feature Strip -->
+  <div class="container my-4">
+    <div class="row g-4 py-4 info-strip shadow-sm rounded-3 text-center bg-white">
+
+      <!-- Fast Delivery -->
+      <div class="col-md-4">
+        <i class="fas fa-truck-fast fa-2x feature-icon"></i>
+        <h6 class="fw-bold mt-3">Fast & Reliable Delivery</h6>
+        <p class="text-muted mb-0">Get your orders delivered on time, every time.</p>
+      </div>
+
+      <!-- Secure Payments -->
+      <div class="col-md-4">
+        <i class="fas fa-shield-halved fa-2x feature-icon"></i>
+        <h6 class="fw-bold mt-3">Secure Payments</h6>
+        <p class="text-muted mb-0">Shop with confidence using our encrypted payment gateways.</p>
+      </div>
+
+      <!-- Customer Support -->
+      <div class="col-md-4">
+        <i class="ri-customer-service-2-line feature-icon"></i>
+        <h6 class="fw-bold mt-3">24/7 Customer Support</h6>
+        <p class="text-muted mb-0">We’re here to assist you anytime, anywhere.</p>
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <div>
+    <h1 style="font-size: 30px; margin-left: 70px; margin-top: 50px;">
+      <span> Featured</span><span style="color:  #0d2a46;"> Collections</span>
+    </h1>
+    <div class="featuredbtn">
+      <a class="skipbtns" href=""><img src="skip2.png" alt="" height="25px" width="25px"></a>
+      <a class="skipbtns" href=""><img src="skip1.png" alt="" height="25px" width="25px"></a>
+    </div>
+  </div>
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<fearured>>>>>>>>>>>>>>>>>>>>> -->
+
+
+  <div class="fearured">
+
+    <div class="pics">
+      <div class="pic1">
+        <div class="bgwhite">
+
+          <img class="collection" src="p1.png" alt="" height="250px" width="270px"><br>
+        </div>
+        <p style="margin-top: 15px;">Autograph Eau De Parfum 100ml <br>For Man</p>
+        <h2> <span>Rs 650</span><span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs
+            1400</span></h2>
+        <!-- <button  class="btnAddToCart"><a style="text-decoration: none; color:white;" href="cart.html">Add to Cart</a></button> -->
+        <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+
+      </div>
+      <div class="pic2">
+        <div class="bgwhite">
+
+          <img class="collection" src="kyros.png" alt="">
+        </div>
+        <p style="margin-top: 15px;">Kyros Eau De Perfum 100ml <br>For Man</p>
+        <h2>Rs 899<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 2000</span></h2>
+        <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+
+      </div>
+      <div class="pic3">
+        <div class="bgwhite">
+
+          <img class="collection" src="oud.png" alt="">
+        </div>
+        <p style="margin-top: 15px;">Autograph Eau De Parfum 100ml <br>For Man</p>
+        <h2>Rs 999<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 2241</span></h2>
+        <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+      </div>
+      <div class="pic4">
+        <div class="bgwhite">
+          <img class="collection" src="nereus.png" alt="">
+        </div>
+        <p style="margin-top: 15px;">Royal Eau De Parfum 100ml <br>For Man</p>
+        <h2>Rs 650<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 1400</span></h2>
+        <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+      </div>
+      <div class="pic5">
+        <div class="bgwhite">
+
+          <img class="collection" src="royal.png" alt="">
+        </div>
+        <p style="margin-top: 15px;">Royal Eau De Parfum 100ml <br>For Man</p>
+        <h2><span> Rs 650<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs
+              1400</span></span></h2>
+        <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<text>>>>>>>>>>>>>>>>>>>>>>>> -->
+
+
+  <div class="text">
+    <p>"It's an art. A craft. A science. At Fragranzia, we're in
+      <br>the business of creating memories that last forever<br>
+      through our fragrances."
+    </p>
+  </div>
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<newarrivals>>>>>>>>>>>>>>>>>>>>>>>>> -->
+
+  <section class="newarrivals">
+    <div class="imgesgroup">
+      <div class="firstset">
+        <img class="newimges1" src="newarivals.png" alt="">
+      </div>
+      <div class="rotatetext1" style="transform: rotate(270deg);">
+
+      </div>
+      <div class="secondset">
+        <img class="newimges1" src="Limitededition.png" alt="">
+        <div class="rotatetext2" style="transform: rotate(270deg);">
+
+        </div>
+      </div>
+      <div class="thirdset">
+        <img class="newimges1" src="bestsellers.png" alt="">
+        <div class="rotatetext3" style="transform: rotate(270deg);">
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<Categories>>>>>>>>>>>>>>>>>> -->
+  <div class="d-flex justify-content-center">
+    <section class="Cate ">
+      <div class="cats">
+        <h2><span>Explore</span> <span class="blue">Categories</span></h2>
+        <div class="seeall">
+          <h2 style="float: right; margin-right:80px; margin-top:-40px;"><a href="products.html"
+              style="color: black;text-decoration: none;">See All</a></h2>
+        </div>
+        <div class="Categories">
+          <div>
+            <div class="explorebg"> <img class="categoriesimgs" src="ajmal.png" alt="">
+              <p style="text-align: center; margin-top: 30px;">Eau De Parfum</p>
+            </div>
+          </div>
+
+          <div>
+            <div class="explorebg">
+              <img class="categoriesimgs" src="aurum.png" alt="">
+              <p style="text-align: center; margin-top: 30px;">Concentrated</p>
+            </div>
+
+          </div>
+          <div>
+            <div class="explorebg"><img class="categoriesimgs" src="musk.png" alt="">
+              <p style="text-align: center; margin-top: 30px;">Deodorants</p>
+            </div>
+          </div>
+          <div>
+            <div class="explorebg"><img class="categoriesimgs " src="facins.png" alt="">
+              <p style="text-align: center; margin-top: 30px;">Body Mist</p>
+            </div>
+          </div>
+          <div>
+            <div class="explorebg"><img class="categoriesimgs" src="combo.png" alt="">
+              <p style="text-align: center; margin-top: 30px;">Combo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </div>
+
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<offerzone>>>>>>>>>>>>>>>>> -->
+
+
+  <section class="offerzone">
+    <div class="offer">
+      <div>
+        <h1 style="font-size: 30px; margin-left: 70px; margin-top: 50px;">
+          <span>Offer Zone</span>
+        </h1>
+        <div class="featuredbtn">
+          <a class="skipbtns" href=""><img src="skip2.png" alt="" height="25px" width="25px"></a>
+          <a class="skipbtns" href=""><img src="skip1.png" alt="" height="25px" width="25px"></a>
+        </div>
+      </div>
+
+      <div class="fearured">
+
+        <div class="pics">
+          <div class="pic1">
+            <div class="bgwhite">
+
+              <img class="collection" src="nereus.png" alt="" height="250px" width="270px"><br>
+            </div>
+            <p style="margin-top: 15px;">Autograph Eau De Parfum 100ml <br>For Man</p>
+            <h2> <span>Rs 650</span><span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;">
+                Rs 1400</span></h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+          <div class="pic2">
+            <div class="bgwhite">
+
+              <img class="collection" src="kyros.png" alt="">
+            </div>
+            <p style="margin-top: 15px;">Kyros Eau De Perfum 100ml <br>For Man</p>
+            <h2>Rs 899<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 2000</span>
+            </h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+          <div class="pic3">
+            <div class="bgwhite">
+
+              <img class="collection" src="oud.png" alt="">
+            </div>
+            <p style="margin-top: 15px;">Autograph Eau De Parfum 100ml <br>For Man</p>
+            <h2>Rs 999<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 2241</span>
+            </h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+          <div class="pic4">
+            <div class="bgwhite">
+              <img class="collection" src="royal.png" alt="">
+            </div>
+            <p style="margin-top: 15px;">Royal Eau De Parfum 100ml <br>For Man</p>
+            <h2>Rs 650<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs 1400</span>
+            </h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+          <div class="pic5">
+            <div class="bgwhite">
+
+              <img class="collection" src="autograph - Copy.png" alt="">
+            </div>
+            <p style="margin-top: 15px;">Royal Eau De Parfum 100ml <br>For Man</p>
+            <h2><span> Rs 650<span style="font-size: 20px; margin-left: 10px; text-decoration:  line-through;"> Rs
+                  1400</span></span></h2>
+            <a href="cart.html" class="btnAddToCart">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<lastpart>>>>>>>>>>>>>>>>>> -->
+
+
+  <section class="last">
+    <div class="lastpart">
+      <h2>Elegance in Every Bottle</h2>
+      <p>Discover Timeless Fragrances crafted for every moment.</p>
+      <a class="lstbtn" href="products.html">Shop Now</a>
+      <!-- <div class="lastimg">
+      <!-- <img class="lastimage" style="height: 350px; width:600px; border-radius: 20px;" src="lastpartimg.jpg" alt=""> -->
+      <!-- </div> -->
+    </div>
+  </section>
+
+
+  <!-- <<<<<<<<<<<<<<<<<<<<<<<<<<<<footer>>>>>>>>>>>>>>>>>> -->
+  <section class="footer">
+    <div class="frag">
+      <H2 style="margin-top: 90px; font-weight: bolder;color:  #0d2a46;">Fragranzia</H2>
+    </div>
+    <div class="page">
+      <div class="all">
+        <p style="font-weight: bold;">Page</p>
+        <p>Home</p>
+        <p>Products</p>
+        <p>Gifting</p>
+        <p>About</p>
+        <p>profile</p>
+      </div>
+      <div class="QuickLinks">
+        <p style="font-weight: bold;">Quick Links</p>
+        <p>Privacy policy</p>
+        <p>Terms and conditions</p>
+        <p>FAQs</p>
+        <p>Customer Service</p>
+
+      </div>
+      <div class="info">
+        <p>qwertyu@gmail.com</p>
+        <p>+9400653289</p>
+        <p style="font-weight: bold;">Social Media</p>
+        <div class="sevenicons">
+          <i class="fa-brands fa-instagram fa-2xl"></i>
+          <i class="fa-brands fa-facebook fa-2xl"></i>
+          <i class="fa-brands fa-twitter fa-2xl"></i>
+          <i class="fa-brands fa-youtube fa-2xl"></i>
+          <i class="fa-brands fa-linkedin fa-2xl"></i>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="underfooter">
+    <div class="web">
+      <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Web Accessibility </p>
+      <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Terms Of Use </p>
+      <p style="border-right: 2px solid black; width: 140px;margin-left: 30px;">Privacy Statement</p>
+      <p style="border-right: 2px solid black; width: 140px; margin-left: 30px;">Contact Us</p>
+    </div>
+
+    <div class="company">
+      <p style="margin-right: 20px;">@2024 fragranzia Company.All reserved.</p>
+    </div>
+  </div>
+
+
+</body>
+
+</html>
